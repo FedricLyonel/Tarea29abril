@@ -1,0 +1,140 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: rgb(151, 116, 9);
+}
+.padre {
+    background-color: rgb(0, 0, 0);
+    padding: 5px;
+}
+header {
+    background-color: rgb(196, 48, 48);
+    color: white;
+    padding: 10px;
+    width: 98%;
+    height: 130px;
+}
+.logo {
+    background-color: rgb(96, 7, 7);
+    color: white;
+    text-align: center;
+    padding: 10px;
+    width: 100px;
+    height: 100px;
+    border: 5px solid black ;
+    border-radius: 15px;
+    margin: 5px;
+}
+.titulo {
+    background-color: rgb(90, 1, 1);
+    color: white;
+    padding: 10px;
+    width: 1000px;
+    height: 100px;
+    font-size: 50px;
+    font-family: fantasy; 
+    text-align: center;
+    text-decoration: underline;
+    border: 5px solid black ;
+    margin: 5px;
+}
+nav {
+    background-color: rgb(196, 48, 48);
+    color: white;
+    padding: 10px;
+    width: 98%;
+    height: 100px;
+}
+.caja {
+    background-color: rgb(96, 7, 7);
+    color: white;
+    text-align: center;
+    padding: 10px;
+    width: 125px;
+    height: 45px;
+    margin-right: 5px;
+    display: inline-block;
+    border: 5px solid black ;
+    border-radius: 15px;
+    margin: 5px;
+    font-family: cursive,italic-cursive;
+    text-transform: uppercase;
+}
+section {
+    background-color: rgb(129, 29, 29);
+    color: white;
+    padding: 10px;
+    width: 98%;
+    height: auto;
+    text-align: justify;
+    font-size: 20px;
+    text-align: center;
+}
+footer {
+    background-color: rgb(233, 54, 54);
+    color: white;
+    padding: 10px;
+    width: 98%;
+    height: 50px;
+    text-align: center;
+}
+a {
+    color: white;
+    text-decoration: none;
+}
+a:hover {
+    color: rgb(253, 92, 184);
+}
+img {
+    width: 93%;
+    height: auto;
+    border: 5px solid black ;
+    border-radius: 15px;
+}
+.imagen {
+    width: 250px;
+    height: auto;
+    border: 5px solid black ;
+    border-radius: 15px;
+}
+.lista {
+    list-style-type: none;
+    padding: 0;
+}
+h3 {
+    color: rgb(255, 255, 255);
+    font-family: cursive,italic-cursive;
+}
+
+.numero1 {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            font-family: sans-serif;
+        }
+.numero3, .numero4 {
+            border: 1px solid #ddd;
+            padding: 5px;
+            text-align: left;
+        }
+.numero3 {
+            background-color: #2c3e50;
+            color: white;
+        }
+.imagen1 {
+    width: 350px;
+    height: auto;
+    border: 5px solid black ;
+    border-radius: 15px;
+        }
+.imagen2 {
+    width: 500px;
+    height: auto;
+    border: 5px solid black ;
+    border-radius: 15px;
+        }
+
+.hijo {
+    text-align: left;
+    display: inline-block;
+    margin-left: 20px;
+}
